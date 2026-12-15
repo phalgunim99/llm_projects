@@ -1,12 +1,19 @@
-from sentence_transformers import SentenceTransformer
+"""Turn text into vectors with a small local model (about 90 MB, downloaded once)."""
+from functools import lru_cache
+
 import numpy as np
 
-MODEL_NAME = 'all-MiniLM-L6-v2'
+from . import config
 
+
+@lru_cache(maxsize=1)
 def get_model():
-    return SentenceTransformer(MODEL_NAME)
+    from fastembed import TextEmbedding
 
-def embed_texts(texts):
-    model = get_model()
-    embs = model.encode(texts, show_progress_bar=False, convert_to_numpy=True)
-    return embs
+    extra = {"specific_model_path": config.EMBED_MODEL_PATH} if config.EMBED_MODEL_PATH else {}
+    return TextEmbedding(config.EMBED_MODEL, **extra)
+
+
+def embed_texts(texts: list[str]) -> np.ndarray:
+    vectors = np.array(list(get_model().embed(texts)), dtype=np.float32)
+    return vectors / np.linalg.norm(vectors, axis=1, keepdims=True)

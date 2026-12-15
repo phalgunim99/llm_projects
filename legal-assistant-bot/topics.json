@@ -1,0 +1,631 @@
+[
+ {
+  "id": "phone",
+  "title": "Using a phone while driving or cycling",
+  "ask": [
+   "Can I hold my mobile while driving?",
+   "texting at the wheel",
+   "sat nav in my hand",
+   "phone on the bicycle"
+  ],
+  "text": "You must not pick up or hold a phone, tablet, sat nav or similar device while driving. You may use it only by voice control, or with a quick glance when the device is in a holder.\n\nThis also applies at a red light. You may only pick the device up when the vehicle is standing still and the engine is fully switched off. An automatic start-stop system does not count as switched off.\n\n- Driver: {246.1}\n- Putting someone in danger: {246.2}\n- Causing damage: {246.3}\n- On a bicycle: {246.4}",
+  "sources": [
+   "StVO § 23 (1a)",
+   "StVO § 23 (1b)"
+  ]
+ },
+ {
+  "id": "speed_limits",
+  "title": "Speed limits",
+  "ask": [
+   "How fast can I drive?",
+   "speed limit on country roads",
+   "is there a limit on the autobahn?",
+   "maximum speed in a city"
+  ],
+  "text": "Unless signs say otherwise, these limits apply to cars and other vehicles up to 3.5 t:\n\n- In built-up areas (after the yellow town sign): 50 km/h\n- Outside built-up areas: 100 km/h\n- Motorways (Autobahn): no general limit\n\nA car with a trailer may drive at most 80 km/h outside built-up areas. With snow chains the limit is always 50 km/h. If fog, snow or rain cuts visibility to less than 50 m, you may not drive faster than 50 km/h.\n\nYou must also slow down whenever the road, weather or traffic requires it, even below the limit.",
+  "sources": [
+   "StVO § 3 (1)",
+   "StVO § 3 (3)",
+   "StVO § 3 (4)",
+   "StVO § 18 (5)"
+  ]
+ },
+ {
+  "id": "red_light",
+  "title": "Running a red light",
+  "ask": [
+   "I went through a red traffic light",
+   "crossed on red",
+   "jumped the lights"
+  ],
+  "text": "The fine for drivers depends on how long the light had been red:\n\n- Red for up to 1 second: {132}\n- Red for more than 1 second: {132.3}\n- Putting someone in danger: {132.1}\n- With danger, after more than 1 second: {132.3.1}\n\nOther road users:\n\n- Bicycle or e-scooter: {132a}, after more than 1 second {132a.3}\n- On foot: {130}",
+  "sources": [
+   "StVO § 37 (2)"
+  ]
+ },
+ {
+  "id": "alcohol",
+  "title": "Alcohol and driving",
+  "ask": [
+   "How much can I drink and still drive?",
+   "blood alcohol limit",
+   "one beer and then the car",
+   "drunk driving"
+  ],
+  "text": "The limit for drivers is 0.5 per mille of alcohol in the blood, or 0.25 mg/l in the breath.\n\nFor new drivers in their two-year probation period and for everyone under 21 the limit is zero.\n\n- 0.5 per mille or more: {241}\n- Second offence: {241.1}\n- Any alcohol during probation or under 21: {243b}\n\nDriving when alcohol has made you unfit to drive is a criminal offence (StGB § 316), which can also cost you your licence. These limits apply to e-scooters too, because they count as motor vehicles.",
+  "sources": [
+   "StVG § 24a (1)",
+   "StVG § 24c (1)",
+   "eKFV § 1 (1)"
+  ]
+ },
+ {
+  "id": "cannabis",
+  "title": "Cannabis and driving",
+  "ask": [
+   "driving after smoking weed",
+   "THC limit",
+   "can I drive after a joint?",
+   "drugs at the wheel"
+  ],
+  "text": "The limit for drivers is 3.5 ng/ml of THC in the blood serum. For new drivers in their probation period and for everyone under 21, any THC is forbidden. Mixing alcohol with THC at or above the limit is punished more heavily.\n\n- 3.5 ng/ml or more: {242}\n- The same together with alcohol: {243a}\n- During probation or under 21: {243b}\n- Other drugs, such as cocaine or amphetamines: {243}\n\nThere is an exception for medicine that was prescribed for a specific illness and taken as directed.",
+  "sources": [
+   "StVG § 24a (1a)",
+   "StVG § 24a (2a)",
+   "StVG § 24a (4)",
+   "StVG § 24c (1)"
+  ]
+ },
+ {
+  "id": "foreign_licence",
+  "title": "Driving with a licence from outside the EU",
+  "ask": [
+   "Can I drive in Germany with my Indian licence?",
+   "international driving permit",
+   "how long is my foreign licence valid?",
+   "non-EU driving license"
+  ],
+  "text": "As a visitor without a normal residence in Germany, you can drive with your foreign licence.\n\nAfter you move to Germany, a licence from outside the EU/EEA is valid for **six more months**. The licence office can extend this by up to six months if you can show that you will live here for no more than 12 months. After that you need a German licence.\n\nIf your licence is not in German, you usually have to carry a translation. EU, EEA and Swiss licences don't need one. An International Driving Permit only counts together with your national licence. Learner permits are not valid.\n\nDriving after the six months counts as driving without a licence, which is a crime (up to one year in prison or a fine).",
+  "sources": [
+   "FeV § 29 (1)",
+   "FeV § 29 (2)",
+   "FeV § 29 (3)",
+   "StVG § 21 (1)"
+  ]
+ },
+ {
+  "id": "exchange_licence",
+  "title": "Exchanging a foreign licence for a German one",
+  "ask": [
+   "convert my driving licence",
+   "do I have to take the driving test again?",
+   "swap licence Umschreibung",
+   "licence from my home country into a German one"
+  ],
+  "text": "EU and EEA licences stay valid in Germany and usually don't have to be exchanged.\n\nFor other countries it depends on an official list (FeV annex 11). If your country or state is on the list, you can skip the theory test, the driving test or both. If it is not on the list, you must pass **both tests**, but you don't have to take the compulsory driving lessons.\n\nYou hand in your foreign licence when you get the German one. Apply at the licence office (Fahrerlaubnisbehörde) of your town or district, and do it early, because your foreign licence is only valid for six months after you move.",
+  "sources": [
+   "FeV § 28 (1)",
+   "FeV § 31 (1)",
+   "FeV § 31 (2)",
+   "FeV § 31 (4)"
+  ]
+ },
+ {
+  "id": "no_licence",
+  "title": "Driving without a valid licence",
+  "ask": [
+   "drove without a driving licence",
+   "never had a licence",
+   "lending my car to someone without a licence"
+  ],
+  "text": "Driving a motor vehicle without the required licence, or during a driving ban, is a crime and not just a fine: up to one year in prison or a criminal fine. If it happens through carelessness, the maximum is six months. The owner can be punished in the same way for letting someone without a licence drive the car.",
+  "sources": [
+   "StVG § 21 (1)",
+   "StVG § 21 (2)"
+  ]
+ },
+ {
+  "id": "carry_documents",
+  "title": "Documents you must carry",
+  "ask": [
+   "forgot my driving licence at home",
+   "what papers do I need in the car?",
+   "vehicle registration document"
+  ],
+  "text": "When you drive, you must carry your driving licence, plus the translation if your foreign licence needs one, and the vehicle registration document (Zulassungsbescheinigung Teil I).\n\n- Licence or translation not with you: {168}\n- Registration document not with you: {174}\n\nThis is only about not having the document with you. Driving without having a licence at all is a crime.",
+  "sources": [
+   "FeV § 4 (2)"
+  ]
+ },
+ {
+  "id": "e_scooter",
+  "title": "E-scooters",
+  "ask": [
+   "where can I ride an electric scooter?",
+   "e-scooter rules",
+   "two people on one scooter",
+   "age for e-scooters"
+  ],
+  "text": "You must be at least 14 years old. You don't need a driving licence, but the scooter needs an approval and a valid insurance sticker.\n\nUse cycle paths, cycle lanes and cycle streets. Only where there are none may you use the road. Pavements and pedestrian zones are forbidden unless a sign allows them. Passengers are not allowed, and you must ride one behind the other.\n\n- No valid insurance sticker: {235}\n- Riding where it is not allowed: {238}\n- Riding side by side: {238a}\n- Red light: {132a}\n\nThe alcohol limits for drivers also apply.",
+  "sources": [
+   "eKFV § 2 (1)",
+   "eKFV § 3",
+   "eKFV § 8",
+   "eKFV § 10 (1)",
+   "eKFV § 11 (1)"
+  ]
+ },
+ {
+  "id": "cycling",
+  "title": "Cycling rules",
+  "ask": [
+   "do I have to use the bike lane?",
+   "riding a bicycle on the pavement",
+   "cycling the wrong way",
+   "bike next to each other"
+  ],
+  "text": "You only have to use a cycle path if it has a blue cycle sign (signs 237, 240 or 241). Otherwise you may ride on the road. Riding side by side is allowed as long as you don't hold up traffic.\n\nChildren under 8 must ride on the pavement or a separate cycle path, and children under 10 may use the pavement. Someone aged 16 or over may ride there with a child under 8. All other cyclists must not use the pavement.\n\n- Riding on the pavement: {2}\n- Not using a compulsory cycle path: {7.1}\n- Using a cycle path in the wrong direction: {7.3}\n- Red light: {132a}\n- Holding a phone: {246.4}",
+  "sources": [
+   "StVO § 2 (4)",
+   "StVO § 2 (5)"
+  ]
+ },
+ {
+  "id": "seatbelt",
+  "title": "Seat belts",
+  "ask": [
+   "do passengers in the back need a belt?",
+   "not wearing a seat belt"
+  ],
+  "text": "Everyone in the car must wear a seat belt while driving, in the front and in the back. The main exceptions are driving at walking speed, for example in a car park, and buses where passengers may stand.\n\n- Not wearing a seat belt: {100}",
+  "sources": [
+   "StVO § 21a (1)"
+  ]
+ },
+ {
+  "id": "child_seat",
+  "title": "Children in cars",
+  "ask": [
+   "when does my child need a child seat?",
+   "booster seat age",
+   "taking kids in the car"
+  ],
+  "text": "Children under 12 who are shorter than 150 cm need a suitable child seat. Both have to be true: from the 12th birthday or from 150 cm, the normal seat belt is enough.\n\n- Child belted, but without the right seat: {98.1}\n- Child not secured at all: {99.1}\n- More than one child not secured: {99.2}",
+  "sources": [
+   "StVO § 21 (1a)"
+  ]
+ },
+ {
+  "id": "passengers",
+  "title": "Number of people in a car",
+  "ask": [
+   "six people in a five seater",
+   "too many passengers"
+  ],
+  "text": "A car may only carry as many people as it has seats with seat belts. If belts are not required for all seats of the car, the number of seats counts. Riding in the boot or on the load area is forbidden.\n\n- Breaking the rules on carrying people: {97}",
+  "sources": [
+   "StVO § 21 (1)",
+   "StVO § 21 (2)"
+  ]
+ },
+ {
+  "id": "parking",
+  "title": "Where you may not park",
+  "ask": [
+   "parked in front of a driveway",
+   "parking near a junction",
+   "how long can I stop?",
+   "parked on the corner"
+  ],
+  "text": "You are parking as soon as you leave the vehicle or stop for more than 3 minutes.\n\nParking is forbidden, for example:\n\n- less than 5 m from a junction (8 m before it if there is a cycle path on the right)\n- in front of driveways, and on narrow roads also opposite them\n- in front of lowered kerbs\n\nWhere even stopping is forbidden: narrow or unclear places, sharp bends, level crossings and marked fire access roads.\n\n- Parking in one of the places in the first list: {54}, blocking someone {54.1}\n- In a fire access road: {53}\n- In a disabled parking space without a permit: {55}",
+  "sources": [
+   "StVO § 12 (1)",
+   "StVO § 12 (2)",
+   "StVO § 12 (3)"
+  ]
+ },
+ {
+  "id": "parking_ticket",
+  "title": "Parking tickets, meters and parking discs",
+  "ask": [
+   "parking meter expired",
+   "how do I set the blue parking disc?",
+   "no parking ticket on the dashboard",
+   "overstayed the parking time"
+  ],
+  "text": "With a ticket machine you need a valid ticket that can be read from outside. A parking disc (Parkscheibe) is set to the **next half-hour mark** after you arrive: if you arrive at 10:10, set it to 10:30.\n\nNo ticket, no disc, or parked for too long:\n\n- up to 30 minutes: {63.1}\n- up to 1 hour: {63.2}\n- up to 2 hours: {63.3}\n- up to 3 hours: {63.4}\n- more than 3 hours: {63.5}",
+  "sources": [
+   "StVO § 13 (1)",
+   "StVO § 13 (2)"
+  ]
+ },
+ {
+  "id": "pavement_parking",
+  "title": "Parking on pavements, cycle paths and in second row",
+  "ask": [
+   "double parked",
+   "two wheels on the sidewalk",
+   "stopped on the bike lane"
+  ],
+  "text": "Parking on pavements and cycle paths is forbidden unless a sign or marking allows it. Stopping or parking in the second row is forbidden as well.\n\n- On a pavement or cycle path: {52a}, blocking someone {52a.1}\n- Stopping on a marked cycle lane (Schutzstreifen): {54a}\n- Stopping in second row: {51a}\n- Parking in second row: {58}, blocking someone {58.1}",
+  "sources": [
+   "StVO § 12 (4)",
+   "StVO § 12 (4a)"
+  ]
+ },
+ {
+  "id": "right_before_left",
+  "title": "Right of way and right before left",
+  "ask": [
+   "who goes first at a crossing without signs?",
+   "rechts vor links",
+   "priority at an intersection"
+  ],
+  "text": "At junctions without signs or traffic lights, whoever comes from the **right** goes first. This does not apply if signs give priority, or to vehicles coming out of a field or forest track.\n\nIf you leave a property, a pedestrian zone or a traffic-calmed area, or cross a lowered kerb, you must give way to everyone.\n\n- Holding up someone who has right of way: {33}\n- Putting them in danger: {34}",
+  "sources": [
+   "StVO § 8 (1)",
+   "StVO § 8 (2)",
+   "StVO § 10"
+  ]
+ },
+ {
+  "id": "roundabout",
+  "title": "Roundabouts",
+  "ask": [
+   "do I indicate in a roundabout?",
+   "who has priority in the circle?"
+  ],
+  "text": "If the roundabout sign stands together with a give-way sign at the entrance, traffic in the circle goes first. Without these signs, right before left applies.\n\nDon't indicate when you enter such a roundabout. Do indicate right before you leave it.",
+  "sources": [
+   "StVO § 8 (1a)",
+   "StVO § 9 (1)"
+  ]
+ },
+ {
+  "id": "emergency_corridor",
+  "title": "Emergency corridor in traffic jams (Rettungsgasse)",
+  "ask": [
+   "traffic jam on the motorway lane for ambulance",
+   "leave space for emergency vehicles in a jam"
+  ],
+  "text": "As soon as traffic on a motorway, or on a road outside town with at least two lanes in your direction, slows to walking speed or stops, you must leave a corridor for police and emergency vehicles. It is always between the **far left lane and the lane next to it**: drivers in the left lane move left, everyone else moves right.\n\n- No corridor: {50}\n- Putting someone in danger: {50.2}\n- Driving through the corridor yourself: {50a}",
+  "sources": [
+   "StVO § 11 (2)"
+  ]
+ },
+ {
+  "id": "blue_light",
+  "title": "Emergency vehicles with blue lights and siren",
+  "ask": [
+   "ambulance behind me with siren",
+   "police car with blue lights"
+  ],
+  "text": "When an emergency vehicle uses blue lights **and** a siren, everyone must make way at once. Move aside carefully and stop if necessary.\n\n- Not making way: {135}\n- Putting someone in danger: {135.1}",
+  "sources": [
+   "StVO § 38 (1)"
+  ]
+ },
+ {
+  "id": "winter_tyres",
+  "title": "Winter tyres",
+  "ask": [
+   "do I need snow tires?",
+   "summer tyres in winter",
+   "driving on ice"
+  ],
+  "text": "There are no fixed dates. You need winter tyres whenever the road has black ice, snow, slush or frost. They have to meet the requirements of StVZO § 36 (4). Motorcycles are exempt.\n\n- Driving on ice or snow without suitable tyres: {5a}\n- Holding up traffic because of it: {5a.1}",
+  "sources": [
+   "StVO § 2 (3a)"
+  ]
+ },
+ {
+  "id": "overtaking",
+  "title": "Overtaking",
+  "ask": [
+   "can I pass on the right?",
+   "overtaking on the autobahn",
+   "no overtaking sign"
+  ],
+  "text": "Overtake on the left. You may only overtake if you can see that you won't get in the way of oncoming traffic, and if you are clearly faster than the other vehicle. It is forbidden when the situation is unclear or a sign prohibits it. Someone waiting to turn left is passed on the right.\n\n- Overtaking on the right in town: {16}\n- Overtaking on the right outside town: {17}\n- Ignoring a no-overtaking sign: {153a}\n- Overtaking without a clear view of oncoming traffic: {19}",
+  "sources": [
+   "StVO § 5 (1)",
+   "StVO § 5 (2)",
+   "StVO § 5 (3)",
+   "StVO § 5 (7)"
+  ]
+ },
+ {
+  "id": "overtaking_bikes",
+  "title": "Distance when overtaking cyclists and pedestrians",
+  "ask": [
+   "how much space for a bicycle when I overtake?",
+   "passing a cyclist"
+  ],
+  "text": "When you overtake cyclists, e-scooters or pedestrians in a motor vehicle, leave at least **1.5 m in town** and **2 m outside town**. If there isn't enough space, stay behind them.",
+  "sources": [
+   "StVO § 5 (4)"
+  ]
+ },
+ {
+  "id": "tailgating",
+  "title": "Distance to the car in front",
+  "ask": [
+   "driving too close",
+   "safe following distance",
+   "tailgating"
+  ],
+  "text": "You must always be able to stop safely if the car in front brakes suddenly. Rule of thumb: keep half your speed in metres, so 60 m at 120 km/h. Fines become serious once you are closer than half of that distance (30 m at 120 km/h).\n\nAt more than 100 km/h, if your distance is:\n\n- less than 5/10 of half your speed: {12.6.1}\n- less than 4/10: {12.6.2}\n- less than 3/10: {12.6.3}\n- less than 2/10: {12.6.4}\n- less than 1/10: {12.6.5}",
+  "sources": [
+   "StVO § 4 (1)"
+  ]
+ },
+ {
+  "id": "motorway",
+  "title": "Motorway rules",
+  "ask": [
+   "reversing on the autobahn",
+   "stopping on the hard shoulder",
+   "wrong way on the motorway",
+   "missed my exit"
+  ],
+  "text": "On motorways you must not turn around, reverse or stop, not even on the hard shoulder, unless you have a breakdown. If you miss your exit, drive on to the next one. Pedestrians, bicycles and vehicles that can't go faster than 60 km/h are not allowed.\n\n- Stopping: {84}\n- Parking: {85}\n- Turning, reversing or driving the wrong way on the main carriageway: {83.3}\n- Using the hard shoulder to get ahead faster: {88}",
+  "sources": [
+   "StVO § 18 (1)",
+   "StVO § 18 (7)",
+   "StVO § 18 (8)",
+   "StVO § 18 (9)"
+  ]
+ },
+ {
+  "id": "pedestrian",
+  "title": "Rules for pedestrians",
+  "ask": [
+   "jaywalking",
+   "crossing the street anywhere",
+   "walking on the road"
+  ],
+  "text": "Use the pavement. Cross the road quickly, by the shortest way, and watch the traffic. If traffic is heavy, cross at junctions, traffic lights or zebra crossings. At a red light you have to wait.\n\nOn a road without a pavement outside town, walk on the left side if you reasonably can.\n\n- Crossing at red: {130}\n- Crossing carelessly and putting someone in danger: {112.1}\n- Walking on a motorway: {86}",
+  "sources": [
+   "StVO § 25 (1)",
+   "StVO § 25 (3)",
+   "StVO § 37 (2)"
+  ]
+ },
+ {
+  "id": "zebra",
+  "title": "Zebra crossings",
+  "ask": [
+   "do I have to stop at a pedestrian crossing?",
+   "people waiting at a crosswalk"
+  ],
+  "text": "If someone clearly wants to use the zebra crossing, you must let them cross. Approach slowly and stop if necessary. You must not overtake there or stop on the crossing in a jam.\n\n- Not letting someone cross, or overtaking there: {113}",
+  "sources": [
+   "StVO § 26 (1)",
+   "StVO § 26 (2)",
+   "StVO § 26 (3)"
+  ]
+ },
+ {
+  "id": "bus_stop",
+  "title": "Buses, trams and school buses at stops",
+  "ask": [
+   "passing a bus with hazard lights",
+   "school bus",
+   "tram stop people getting off"
+  ],
+  "text": "Drive past a bus or tram at a stop carefully. If passengers are getting on or off, pass on the right only at walking speed and wait if necessary.\n\nIf a bus approaches a stop with its hazard lights on, you must not overtake it. While it stands there with hazard lights on, everyone passes at walking speed, including oncoming traffic on the same carriageway.\n\n- Overtaking a bus that approaches with hazard lights: {93}\n- Getting in the way of passengers while it stands with hazard lights on: {95.1}, putting them in danger {95.2}",
+  "sources": [
+   "StVO § 20 (1)",
+   "StVO § 20 (2)",
+   "StVO § 20 (3)",
+   "StVO § 20 (4)"
+  ]
+ },
+ {
+  "id": "accident",
+  "title": "What to do after an accident",
+  "ask": [
+   "I hit a parked car",
+   "hit and run",
+   "crash what now",
+   "scratched another car and nobody was there"
+  ],
+  "text": "1. Stop at once and secure the place.\n2. Help anyone who is injured. Call **112** for an ambulance and **110** for the police.\n3. Give the other people involved your name and address, and show your licence and registration document if they ask.\n4. Stay until your details have been recorded. If nobody is there, wait for a reasonable time, leave your name and address, and then report the accident without delay, for example to the nearest police station.\n\nA note on the windscreen alone is not enough. Leaving the scene of an accident is a crime (StGB § 142), even after a small scratch.",
+  "sources": [
+   "StVO § 34 (1)"
+  ]
+ },
+ {
+  "id": "points",
+  "title": "Points in Flensburg",
+  "ask": [
+   "how many points until I lose my licence?",
+   "points on my licence",
+   "Flensburg"
+  ],
+  "text": "Serious traffic offences give you one to three points in the national register in Flensburg:\n\n- 1 to 3 points: recorded\n- 4 or 5 points: written reminder\n- 6 or 7 points: formal warning\n- 8 points: you lose your licence, for at least six months\n\nWith one to five points, a voluntary course (Fahreignungsseminar) removes one point, but only once every five years.",
+  "sources": [
+   "StVG § 4 (2)",
+   "StVG § 4 (4)",
+   "StVG § 4 (5)",
+   "StVG § 4 (7)",
+   "StVG § 4 (10)"
+  ]
+ },
+ {
+  "id": "probation",
+  "title": "Probation period for new drivers",
+  "ask": [
+   "I just got my licence what is Probezeit",
+   "new driver rules",
+   "first two years of driving"
+  ],
+  "text": "Your first licence is on probation for two years. One serious or two less serious offences in that time mean a compulsory course (Aufbauseminar), and the probation period becomes two years longer.\n\nWhen you get a German licence for a foreign one, the time since you got the foreign licence counts.\n\nAlcohol and THC are completely forbidden during probation: {243b}",
+  "sources": [
+   "StVG § 2a (1)",
+   "StVG § 2a (2)",
+   "StVG § 2a (2a)",
+   "StVG § 24c (1)"
+  ]
+ },
+ {
+  "id": "driving_ban",
+  "title": "Driving bans (Fahrverbot)",
+  "ask": [
+   "how does a driving ban work?",
+   "when do I have to hand in my licence?",
+   "lose my license for a month"
+  ],
+  "text": "A driving ban lasts one to three months. You hand in your German or EU licence for that time and get it back afterwards. In a licence from another country, the ban is noted instead. If you had no ban in the two years before, the start can be delayed by up to four months after the decision is final.\n\nThis is different from losing your licence (Entziehung), after which you have to apply for a new one. Driving during a ban is a crime.",
+  "sources": [
+   "StVG § 25 (1)",
+   "StVG § 25 (2a)",
+   "StVG § 25 (3)",
+   "StVG § 21 (1)"
+  ]
+ },
+ {
+  "id": "radar_app",
+  "title": "Speed camera warnings and radar apps",
+  "ask": [
+   "is it legal to use a speed trap app?",
+   "radar detector",
+   "camera alerts on my phone"
+  ],
+  "text": "Drivers must not use or carry a switched-on radar detector. If an app or sat nav can warn you about speed cameras, you must not use that function while driving.\n\n- Using or carrying such a device: {247}",
+  "sources": [
+   "StVO § 23 (1c)"
+  ]
+ },
+ {
+  "id": "horn",
+  "title": "Horn, flashing headlights and hazard lights",
+  "ask": [
+   "honking in the city",
+   "flashing my lights at someone",
+   "when can I use hazard lights?"
+  ],
+  "text": "You may only use the horn or flash your headlights when you or others are in danger, or to announce overtaking outside town. Hazard lights are for breakdowns, towing and warning others, for example at the end of a traffic jam.\n\n- Annoying others with horn or lights: {70}\n- Misusing hazard lights: {72}",
+  "sources": [
+   "StVO § 16 (1)",
+   "StVO § 16 (2)"
+  ]
+ },
+ {
+  "id": "lights",
+  "title": "When to switch on the lights",
+  "ask": [
+   "fog lights",
+   "headlights during the day",
+   "driving in the dark without lights"
+  ],
+  "text": "Switch on dipped headlights at dusk, in the dark and when visibility is poor. In thick fog, snow or rain you need them during the day too. Rear fog lights are only allowed when fog cuts visibility to less than 50 m. Motorcycles need dipped headlights or daytime running lights all the time.",
+  "sources": [
+   "StVO § 17 (1)",
+   "StVO § 17 (2)",
+   "StVO § 17 (2a)",
+   "StVO § 17 (3)"
+  ]
+ },
+ {
+  "id": "low_emission_zone",
+  "title": "Low-emission zones (Umweltzone)",
+  "ask": [
+   "do I need a green sticker?",
+   "environmental badge for the city centre"
+  ],
+  "text": "Many cities have a low-emission zone (sign 270.1). You may only drive there if your vehicle has the sticker that the sign shows, usually the green one. Foreign cars need it too.\n\n- Driving in the zone without permission: {153}",
+  "sources": [
+   "StVO § 41 (1)"
+  ]
+ },
+ {
+  "id": "noise",
+  "title": "Noise and leaving the engine running",
+  "ask": [
+   "letting the engine idle",
+   "loud car",
+   "driving up and down the street for fun"
+  ],
+  "text": "Unnecessary noise and fumes are forbidden. That includes leaving the engine running for no reason and slamming doors. Driving up and down in town for no reason is forbidden if it disturbs others.\n\n- Unnecessary noise or fumes: {117}\n- Driving around pointlessly and disturbing others: {118}",
+  "sources": [
+   "StVO § 30 (1)"
+  ]
+ },
+ {
+  "id": "helmet",
+  "title": "Motorcycle helmets",
+  "ask": [
+   "riding a motorbike without a helmet",
+   "scooter helmet"
+  ],
+  "text": "On motorcycles, mopeds and similar open vehicles that can go faster than 20 km/h, both the rider and the passenger must wear a suitable helmet.\n\n- Riding without a helmet: {101}",
+  "sources": [
+   "StVO § 21a (2)"
+  ]
+ },
+ {
+  "id": "level_crossing",
+  "title": "Level crossings",
+  "ask": [
+   "railway crossing barrier closing",
+   "crossing the tracks when the light flashes"
+  ],
+  "text": "Trains always go first at crossings with a St Andrew's cross. You must wait when a train is coming, a light flashes red, the barriers are moving or closed, or you hear a signal.\n\n- Crossing although you should have waited: {89b.2}\n- Driving around closed barriers: {244}\n- On foot or by bicycle past closed barriers: {245}",
+  "sources": [
+   "StVO § 19 (1)",
+   "StVO § 19 (2)"
+  ]
+ },
+ {
+  "id": "traffic_calmed",
+  "title": "Traffic-calmed areas (Spielstraße)",
+  "ask": [
+   "blue sign with playing children",
+   "walking speed zone"
+  ],
+  "text": "In a traffic-calmed area (blue sign 325.1 with playing children) you must drive at walking speed. Pedestrians may use the whole street, and children may play there. You may only park in marked spaces, and you must give way to everyone when you leave the area.\n\n- Faster than walking speed: {157.1}, or more under the speeding table\n- Putting a pedestrian in danger: {157.3}\n- Parking outside the marked spaces: {159}",
+  "sources": [
+   "StVO § 42 (2)",
+   "StVO § 10"
+  ]
+ },
+ {
+  "id": "police",
+  "title": "Police signs and traffic stops",
+  "ask": [
+   "police told me to stop",
+   "do I have to follow a police officer's signal?"
+  ],
+  "text": "You must follow the signs and instructions of police officers. They come before traffic lights, signs and rules. The police may also stop you for a traffic check.\n\n- Not following a police sign or order to stop: {129}",
+  "sources": [
+   "StVO § 36 (1)",
+   "StVO § 36 (5)"
+  ]
+ },
+ {
+  "id": "face_cover",
+  "title": "Covering your face while driving",
+  "ask": [
+   "mask at the wheel",
+   "driving with a costume or veil"
+  ],
+  "text": "Drivers of motor vehicles must not cover their face so much that they can't be recognised. Motorcycle helmets are fine.\n\n- Covering your face: {247a}",
+  "sources": [
+   "StVO § 23 (4)"
+  ]
+ },
+ {
+  "id": "truck_sunday",
+  "title": "Sunday driving ban for trucks",
+  "ask": [
+   "can a lorry drive on Sunday?",
+   "truck on public holidays"
+  ],
+  "text": "Trucks over 7.5 t and trucks with trailers must not be used to transport goods for business on Sundays and public holidays between 0:00 and 22:00. There are exceptions, for example for fresh milk, meat, fish, fruit and vegetables.\n\n- Driver: {119}",
+  "sources": [
+   "StVO § 30 (3)"
+  ]
+ }
+]

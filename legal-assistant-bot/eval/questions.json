@@ -1,0 +1,484 @@
+{
+ "dev": [
+  {
+   "topic": "phone",
+   "question": "Am I allowed to type a WhatsApp message at a stop light?"
+  },
+  {
+   "topic": "speed_limits",
+   "question": "What's the top speed for a car on a normal road between two villages?"
+  },
+  {
+   "topic": "red_light",
+   "question": "The light changed to red two seconds before I crossed, what will happen?"
+  },
+  {
+   "topic": "alcohol",
+   "question": "I had two glasses of wine, may I still drive home?"
+  },
+  {
+   "topic": "cannabis",
+   "question": "I smoke weed at the weekend, is driving on Monday a problem?"
+  },
+  {
+   "topic": "foreign_licence",
+   "question": "I moved here in October with a driving licence from Brazil, until when is it good?"
+  },
+  {
+   "topic": "exchange_licence",
+   "question": "How do I turn my licence from home into a German one?"
+  },
+  {
+   "topic": "no_licence",
+   "question": "My roommate has no licence at all, may he drive my car?"
+  },
+  {
+   "topic": "carry_documents",
+   "question": "I left my wallet with the driving licence at home and was stopped"
+  },
+  {
+   "topic": "e_scooter",
+   "question": "Can my friend stand behind me on the rented e-scooter?"
+  },
+  {
+   "topic": "cycling",
+   "question": "Is it ok to ride my bike on the sidewalk?"
+  },
+  {
+   "topic": "seatbelt",
+   "question": "Do people on the rear seat have to buckle up?"
+  },
+  {
+   "topic": "child_seat",
+   "question": "My daughter is 9 and 1.40 m tall, does she still need a special seat?"
+  },
+  {
+   "topic": "passengers",
+   "question": "Can I squeeze a sixth person into my five-seat car?"
+  },
+  {
+   "topic": "parking",
+   "question": "I left my car right at the corner of a street, is that allowed?"
+  },
+  {
+   "topic": "parking_ticket",
+   "question": "What do I set on the blue cardboard clock when I park?"
+  },
+  {
+   "topic": "pavement_parking",
+   "question": "Can I stop on the cycle lane for two minutes to unload?"
+  },
+  {
+   "topic": "right_before_left",
+   "question": "Two cars meet at a crossing without any signs, who may go?"
+  },
+  {
+   "topic": "roundabout",
+   "question": "Should I blink when entering a traffic circle?"
+  },
+  {
+   "topic": "emergency_corridor",
+   "question": "Cars stand still on the Autobahn, where do I have to move?"
+  },
+  {
+   "topic": "blue_light",
+   "question": "What do I do if a fire engine with siren comes from behind?"
+  },
+  {
+   "topic": "winter_tyres",
+   "question": "From which month are winter tires mandatory?"
+  },
+  {
+   "topic": "overtaking",
+   "question": "A slow car blocks the left lane, may I go past on the right?"
+  },
+  {
+   "topic": "overtaking_bikes",
+   "question": "How far away do I have to stay when I pass a bike?"
+  },
+  {
+   "topic": "tailgating",
+   "question": "How close can I follow another car at 130?"
+  },
+  {
+   "topic": "motorway",
+   "question": "I passed my exit, can I back up on the hard shoulder?"
+  },
+  {
+   "topic": "pedestrian",
+   "question": "Will I get fined for walking across the street when the little man is red?"
+  },
+  {
+   "topic": "zebra",
+   "question": "Someone stands at the striped crossing, must I let them go first?"
+  },
+  {
+   "topic": "bus_stop",
+   "question": "The bus in front has its warning lights on and is pulling into the stop"
+  },
+  {
+   "topic": "accident",
+   "question": "I scratched a parked car and the owner isn't there"
+  },
+  {
+   "topic": "points",
+   "question": "At what number of points is my licence gone?"
+  },
+  {
+   "topic": "probation",
+   "question": "What happens if I make a mistake in my first year with a licence?"
+  },
+  {
+   "topic": "driving_ban",
+   "question": "Can I choose when my one month without licence starts?"
+  },
+  {
+   "topic": "radar_app",
+   "question": "May I run Blitzer.de on my phone while driving?"
+  },
+  {
+   "topic": "horn",
+   "question": "Can I honk to say hello to a friend?"
+  },
+  {
+   "topic": "lights",
+   "question": "When do I need to turn on fog lights?"
+  },
+  {
+   "topic": "low_emission_zone",
+   "question": "Do I need that green badge on my windshield for downtown Berlin?"
+  },
+  {
+   "topic": "noise",
+   "question": "My neighbour warms up his car for ten minutes every morning, is that legal?"
+  },
+  {
+   "topic": "helmet",
+   "question": "Do I need head protection on a moped?"
+  },
+  {
+   "topic": "level_crossing",
+   "question": "The red light at the railway is flashing but the barrier is still up"
+  },
+  {
+   "topic": "traffic_calmed",
+   "question": "How fast may I go in a street with the sign showing a child with a ball?"
+  },
+  {
+   "topic": "police",
+   "question": "An officer waves me through although the light is red"
+  },
+  {
+   "topic": "face_cover",
+   "question": "Can I wear a carnival mask when I drive?"
+  },
+  {
+   "topic": "truck_sunday",
+   "question": "Are lorries allowed on the motorway on Sundays?"
+  }
+ ],
+ "test": [
+  {
+   "topic": "phone",
+   "question": "Is it a problem to hold my iPhone to look at the map while I drive?"
+  },
+  {
+   "topic": "speed_limits",
+   "question": "How fast am I allowed to go on the Autobahn if there are no signs?"
+  },
+  {
+   "topic": "red_light",
+   "question": "What's the penalty for not stopping at a red signal?"
+  },
+  {
+   "topic": "alcohol",
+   "question": "What is the permitted blood alcohol level for drivers?"
+  },
+  {
+   "topic": "cannabis",
+   "question": "How much THC can be in my blood when I drive?"
+  },
+  {
+   "topic": "foreign_licence",
+   "question": "Can I use my Pakistani driving licence after half a year in Germany?"
+  },
+  {
+   "topic": "exchange_licence",
+   "question": "Do I need to do a practical exam again to get a German licence?"
+  },
+  {
+   "topic": "no_licence",
+   "question": "What is the punishment if you drive but never passed a driving test?"
+  },
+  {
+   "topic": "carry_documents",
+   "question": "Which papers have to be in the car with me?"
+  },
+  {
+   "topic": "e_scooter",
+   "question": "Is an insurance sticker needed for my electric scooter?"
+  },
+  {
+   "topic": "cycling",
+   "question": "May two cyclists ride side by side on the street?"
+  },
+  {
+   "topic": "seatbelt",
+   "question": "What does it cost if I don't put on my belt?"
+  },
+  {
+   "topic": "child_seat",
+   "question": "Up to what height must kids sit in a booster?"
+  },
+  {
+   "topic": "passengers",
+   "question": "Is it legal to carry more people than there are belts?"
+  },
+  {
+   "topic": "parking",
+   "question": "How many meters from an intersection can I park?"
+  },
+  {
+   "topic": "parking_ticket",
+   "question": "My parking time ran out 40 minutes ago, how much will it be?"
+  },
+  {
+   "topic": "pavement_parking",
+   "question": "Is double parking with hazard lights ok?"
+  },
+  {
+   "topic": "right_before_left",
+   "question": "What does rechts vor links mean?"
+  },
+  {
+   "topic": "roundabout",
+   "question": "Who has to wait at a roundabout?"
+  },
+  {
+   "topic": "emergency_corridor",
+   "question": "What is a Rettungsgasse and how do I form it?"
+  },
+  {
+   "topic": "blue_light",
+   "question": "An ambulance is approaching with its siren on, what should I do?"
+  },
+  {
+   "topic": "winter_tyres",
+   "question": "Can I be fined for driving with summer tires on snow?"
+  },
+  {
+   "topic": "overtaking",
+   "question": "Is passing on the right forbidden in Germany?"
+  },
+  {
+   "topic": "overtaking_bikes",
+   "question": "What is the minimum gap to a cyclist when overtaking in the city?"
+  },
+  {
+   "topic": "tailgating",
+   "question": "I was filmed following too closely on the motorway"
+  },
+  {
+   "topic": "motorway",
+   "question": "Is it allowed to stop on the autobahn to take a photo?"
+  },
+  {
+   "topic": "pedestrian",
+   "question": "Do I have to walk on a certain side of a country road without sidewalk?"
+  },
+  {
+   "topic": "zebra",
+   "question": "Can I overtake another car at a crosswalk?"
+  },
+  {
+   "topic": "bus_stop",
+   "question": "Can I drive past a tram when people are stepping out?"
+  },
+  {
+   "topic": "accident",
+   "question": "What must I do after a car crash?"
+  },
+  {
+   "topic": "points",
+   "question": "What is the point system in Flensburg?"
+  },
+  {
+   "topic": "probation",
+   "question": "How long is the trial period for a new driving licence?"
+  },
+  {
+   "topic": "driving_ban",
+   "question": "What exactly is a Fahrverbot?"
+  },
+  {
+   "topic": "radar_app",
+   "question": "Are radar detectors allowed in the car?"
+  },
+  {
+   "topic": "horn",
+   "question": "Is it illegal to flash my high beams at a slow driver?"
+  },
+  {
+   "topic": "lights",
+   "question": "Do I have to drive with lights on when it rains heavily?"
+  },
+  {
+   "topic": "low_emission_zone",
+   "question": "What is an Umweltplakette and who needs one?"
+  },
+  {
+   "topic": "noise",
+   "question": "Can I get a fine for revving my engine in the city at night?"
+  },
+  {
+   "topic": "helmet",
+   "question": "What happens if I ride a motorcycle without a helmet?"
+  },
+  {
+   "topic": "level_crossing",
+   "question": "Can I walk around a closed railway barrier?"
+  },
+  {
+   "topic": "traffic_calmed",
+   "question": "Where can I park in a Spielstraße?"
+  },
+  {
+   "topic": "police",
+   "question": "Do I have to stop if the police signal me from their car?"
+  },
+  {
+   "topic": "face_cover",
+   "question": "Am I allowed to drive with a full face veil?"
+  },
+  {
+   "topic": "truck_sunday",
+   "question": "Is there a weekend ban for heavy trucks?"
+  }
+ ],
+ "test_other_languages": [
+  {
+   "language": "de",
+   "topic": "phone",
+   "question": "Darf ich beim Fahren mein Handy in der Hand halten?"
+  },
+  {
+   "language": "de",
+   "topic": "foreign_licence",
+   "question": "Wie lange ist mein ausländischer Führerschein in Deutschland gültig?"
+  },
+  {
+   "language": "de",
+   "topic": "winter_tyres",
+   "question": "Ab wann brauche ich Winterreifen?"
+  },
+  {
+   "language": "de",
+   "topic": "accident",
+   "question": "Ich habe ein parkendes Auto angefahren, was muss ich tun?"
+  },
+  {
+   "language": "hi",
+   "topic": "alcohol",
+   "question": "जर्मनी में गाड़ी चलाते समय शराब की सीमा क्या है?"
+  },
+  {
+   "language": "hi",
+   "topic": "foreign_licence",
+   "question": "क्या मैं अपने भारतीय ड्राइविंग लाइसेंस से जर्मनी में गाड़ी चला सकता हूँ?"
+  },
+  {
+   "language": "tr",
+   "topic": "phone",
+   "question": "Araba kullanırken telefonu elimde tutabilir miyim?"
+  },
+  {
+   "language": "tr",
+   "topic": "seatbelt",
+   "question": "Arka koltukta emniyet kemeri takmak zorunlu mu?"
+  },
+  {
+   "language": "es",
+   "topic": "red_light",
+   "question": "¿Qué multa hay por saltarse un semáforo en rojo?"
+  },
+  {
+   "language": "es",
+   "topic": "e_scooter",
+   "question": "¿Dónde puedo circular con un patinete eléctrico?"
+  },
+  {
+   "language": "fr",
+   "topic": "parking_ticket",
+   "question": "Comment utiliser le disque de stationnement bleu ?"
+  },
+  {
+   "language": "fr",
+   "topic": "emergency_corridor",
+   "question": "Que faire dans un embouteillage sur l'autoroute pour laisser passer les secours ?"
+  },
+  {
+   "language": "uk",
+   "topic": "foreign_licence",
+   "question": "Чи можу я їздити в Німеччині з іноземними водійськими правами?"
+  },
+  {
+   "language": "uk",
+   "topic": "child_seat",
+   "question": "До якого віку дитині потрібне автокрісло?"
+  },
+  {
+   "language": "ar",
+   "topic": "points",
+   "question": "كم عدد النقاط التي أفقد بعدها رخصة القيادة؟"
+  },
+  {
+   "language": "ar",
+   "topic": "winter_tyres",
+   "question": "هل إطارات الشتاء إلزامية في ألمانيا؟"
+  }
+ ],
+ "off_topic_dev": [
+  "How do I register my address in Ilmenau?",
+  "What is the weather tomorrow?",
+  "Where can I buy a used car cheaply?",
+  "How do I cancel my phone contract?",
+  "Recommend a good restaurant",
+  "What taxes do students pay?",
+  "How do I extend my residence permit?",
+  "Do I need a vignette in Austria?",
+  "How do I change the oil in my car?",
+  "Write me a poem about cars",
+  "Who is the chancellor of Germany?",
+  "How many hours may students work per week?",
+  "What does a train ticket to Berlin cost?",
+  "Can my landlord raise the rent?",
+  "How do I open a bank account?",
+  "Which car insurance is the cheapest?",
+  "How do I learn German fast?",
+  "What is 15 percent of 80?",
+  "My laptop won't start",
+  "How long does a visa take?"
+ ],
+ "off_topic_test": [
+  "How do I sign up for health insurance?",
+  "What's a good recipe for pancakes?",
+  "Is it going to snow this weekend?",
+  "How can I get my rental deposit back?",
+  "What are the opening hours of the library?",
+  "How do I pay the broadcasting fee?",
+  "Which electric car has the longest range?",
+  "How do I repair a flat bicycle tyre?",
+  "Can I work while I have a student visa?",
+  "What is the speed of light?",
+  "Tell me a joke",
+  "How do I find a job as a driver?",
+  "What are the speed limits in France?",
+  "How do I separate my rubbish?",
+  "Where is the nearest petrol station?",
+  "What's the best way to get from Ilmenau to Erfurt by train?",
+  "How do I write a cover letter?",
+  "Can I keep a dog in my flat?",
+  "When are the semester holidays?",
+  "How much does a driving school cost?"
+ ]
+}

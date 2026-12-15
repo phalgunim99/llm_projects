@@ -1,2 +1,16 @@
-This is a small sample document about traffic laws.
-You can replace with your PDFs.
+# NightlyBackupFailed
+
+## Meaning
+
+Example of your own runbook. Every file in this folder (.md, .txt, .html or .pdf) is added to the search
+when you run the indexer again. The nightly database backup did not finish.
+
+## Diagnosis
+
+- Read the log of the backup job: `journalctl -u nightly-backup.service --since yesterday`
+- Check the free space on the backup disk: `df -h /mnt/backup`
+
+## Mitigation
+
+- If the disk is full, remove backups that are older than your retention time.
+- Start the backup again: `systemctl start nightly-backup.service`

@@ -1,0 +1,138 @@
+{
+ "dev": [
+  {
+   "question": "I was 25 km/h too fast in the city",
+   "over": 25,
+   "place": "in",
+   "vehicle": "car"
+  },
+  {
+   "question": "Caught doing 75 in a 50 zone",
+   "over": 25,
+   "place": null,
+   "vehicle": "car"
+  },
+  {
+   "question": "flashed at 132 km/h where 100 is allowed on the autobahn",
+   "over": 32,
+   "place": "out",
+   "vehicle": "car"
+  },
+  {
+   "question": "18 over the limit outside town",
+   "over": 18,
+   "place": "out",
+   "vehicle": "car"
+  },
+  {
+   "question": "Ich bin innerorts 22 km/h zu schnell gefahren",
+   "over": 22,
+   "place": "in",
+   "vehicle": "car"
+  },
+  {
+   "question": "drove 98 instead of 80 with a trailer on a country road",
+   "over": 18,
+   "place": "out",
+   "vehicle": "heavy"
+  },
+  {
+   "question": "speed limit 30, I was going 51 near a school",
+   "over": 21,
+   "place": "in",
+   "vehicle": "car"
+  },
+  {
+   "question": "What is the speed limit in town?",
+   "over": null,
+   "place": null,
+   "vehicle": null
+  },
+  {
+   "question": "How fast can I drive with snow chains?",
+   "over": null,
+   "place": null,
+   "vehicle": null
+  },
+  {
+   "question": "I got flashed yesterday, what now?",
+   "over": null,
+   "place": null,
+   "vehicle": null
+  }
+ ],
+ "test": [
+  {
+   "question": "I drove 41 km/h above the limit on a motorway",
+   "over": 41,
+   "place": "out",
+   "vehicle": "car"
+  },
+  {
+   "question": "got a speeding ticket, 67 in a 50 in town",
+   "over": 17,
+   "place": "in",
+   "vehicle": "car"
+  },
+  {
+   "question": "The limit was 120 and I drove 155 on the Autobahn",
+   "over": 35,
+   "place": "out",
+   "vehicle": "car"
+  },
+  {
+   "question": "Blitzer: 58 in der 30er Zone in der Stadt",
+   "over": 28,
+   "place": "in",
+   "vehicle": "car"
+  },
+  {
+   "question": "My truck was 12 km/h too fast in a village",
+   "over": 12,
+   "place": "in",
+   "vehicle": "heavy"
+  },
+  {
+   "question": "speeding 8 kmh over, inside city limits",
+   "over": 8,
+   "place": "in",
+   "vehicle": "car"
+  },
+  {
+   "question": "I was 71 km/h faster than allowed outside built-up areas",
+   "over": 71,
+   "place": "out",
+   "vehicle": "car"
+  },
+  {
+   "question": "Außerorts 130 statt 100 gefahren, was kostet das?",
+   "over": 30,
+   "place": "out",
+   "vehicle": "car"
+  },
+  {
+   "question": "Is there a general speed limit of 130 on the motorway?",
+   "over": null,
+   "place": null,
+   "vehicle": null
+  },
+  {
+   "question": "Can I drive 100 on a country road?",
+   "over": null,
+   "place": null,
+   "vehicle": null
+  },
+  {
+   "question": "how many points until my licence is gone?",
+   "over": null,
+   "place": null,
+   "vehicle": null
+  },
+  {
+   "question": "What is a 30 zone?",
+   "over": null,
+   "place": null,
+   "vehicle": null
+  }
+ ]
+}

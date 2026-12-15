@@ -1,0 +1,36 @@
+{
+ "dev": [
+  {"question": "pod keeps restarting all the time", "runbook": "KubePodCrashLooping"},
+  {"question": "my deployment doesn't have enough replicas running", "runbook": "KubeDeploymentReplicasMismatch"},
+  {"question": "a worker node dropped out of the cluster, what now?", "runbook": "KubeNodeNotReady"},
+  {"question": "the disk on one of our servers is almost full", "runbook": "NodeFilesystemAlmostOutOfSpace"},
+  {"question": "volume of the database pod is running out of space", "runbook": "KubePersistentVolumeFillingUp"},
+  {"question": "the time on this machine is wrong", "runbook": "NodeClockSkewDetected"},
+  {"question": "prometheus won't load my new config", "runbook": "PrometheusBadConfig"},
+  {"question": "we don't get any alert emails anymore", "runbook": "AlertmanagerFailedToSendAlerts"},
+  {"question": "autoscaler is at its limit and can't add more pods", "runbook": "KubeHpaMaxedOut"},
+  {"question": "a certificate for the kubelet is going to expire soon", "runbook": "KubeletClientCertificateExpiration"},
+  {"question": "etcd has lost its leader", "runbook": "etcdNoLeader"},
+  {"question": "nightly job failed", "runbook": "KubeJobFailed"},
+  {"question": "one disk in the raid array is broken", "runbook": "NodeRAIDDegraded"},
+  {"question": "container is slow because it gets too little cpu", "runbook": "CPUThrottlingHigh"},
+  {"question": "kubernetes api is completely unreachable", "runbook": "KubeAPIDown"}
+ ],
+ "test": [
+  {"question": "pods are stuck and never become ready", "runbook": "KubePodNotReady"},
+  {"question": "container hangs in waiting and doesn't start", "runbook": "KubeContainerWaiting"},
+  {"question": "the statefulset is missing some of its pods", "runbook": "KubeStatefulSetReplicasMismatch"},
+  {"question": "can't create any more files although there is free disk space", "runbook": "NodeFilesystemAlmostOutOfFiles"},
+  {"question": "the server has too many open files", "runbook": "NodeFileDescriptorLimit"},
+  {"question": "lots of packets are lost when receiving on the network card", "runbook": "NodeNetworkReceiveErrs"},
+  {"question": "our clusters have different kubernetes versions on the nodes", "runbook": "KubeVersionMismatch"},
+  {"question": "namespace has almost used up its quota", "runbook": "KubeQuotaAlmostFull"},
+  {"question": "we promised more memory to pods than the cluster really has", "runbook": "KubeMemoryOvercommit"},
+  {"question": "the kubernetes scheduler has disappeared", "runbook": "KubeSchedulerDown"},
+  {"question": "prometheus is not scraping anything", "runbook": "PrometheusNotIngestingSamples"},
+  {"question": "prometheus can't reach alertmanager", "runbook": "PrometheusNotConnectedToAlertmanagers"},
+  {"question": "a node can't take more pods", "runbook": "KubeletTooManyPods"},
+  {"question": "daemonset rollout is not moving forward", "runbook": "KubeDaemonSetRolloutStuck"},
+  {"question": "etcd database is close to its size limit", "runbook": "etcdBackendQuotaLowSpace"}
+ ]
+}

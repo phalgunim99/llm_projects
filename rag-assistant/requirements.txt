@@ -1,7 +1,12 @@
-fastapi
-uvicorn[standard]
-streamlit
-sentence-transformers
-faiss-cpu
-numpy
-requests
+# The upper limits keep out major versions that this project was not tested with.
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+streamlit>=1.50,<2
+fastembed>=0.6,<0.11
+faiss-cpu>=1.9,<2
+rank-bm25>=0.2.2,<0.3
+numpy>=1.26,<3
+pymupdf>=1.24,<3
+pyyaml>=6.0,<7
+httpx>=0.27,<1
+pytest>=8.0,<10

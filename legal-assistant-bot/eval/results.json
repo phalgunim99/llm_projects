@@ -1,0 +1,74 @@
+{
+ "law_version": "2026-12-13",
+ "dev": {
+  "questions": 44,
+  "methods": {
+   "Keyword search": {
+    "first": 0.6136363636363636,
+    "top3": 0.8863636363636364
+   },
+   "Vector search": {
+    "first": 0.7045454545454546,
+    "top3": 0.8181818181818182
+   },
+   "Combined (used)": {
+    "first": 0.7954545454545454,
+    "top3": 0.9318181818181818
+   }
+  },
+  "wrongly_rejected": 1,
+  "off_topic_rejected": [
+   19,
+   20
+  ],
+  "speeding_understood": [
+   10,
+   10
+  ]
+ },
+ "test": {
+  "questions": 44,
+  "methods": {
+   "Keyword search": {
+    "first": 0.8636363636363636,
+    "top3": 0.9545454545454546
+   },
+   "Vector search": {
+    "first": 0.8863636363636364,
+    "top3": 0.9545454545454546
+   },
+   "Combined (used)": {
+    "first": 0.9090909090909091,
+    "top3": 0.9772727272727273
+   }
+  },
+  "wrongly_rejected": 0,
+  "off_topic_rejected": [
+   15,
+   20
+  ],
+  "speeding_understood": [
+   11,
+   12
+  ]
+ },
+ "test_other_languages": {
+  "questions": 16,
+  "methods": {
+   "Keyword search": {
+    "first": 0.0625,
+    "top3": 0.125
+   },
+   "Vector search": {
+    "first": 0.75,
+    "top3": 0.875
+   },
+   "Combined (used)": {
+    "first": 0.875,
+    "top3": 1
+   }
+  },
+  "wrongly_rejected": 0
+ },
+ "median_ms": 7.6
+}

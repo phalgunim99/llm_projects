@@ -1,0 +1,1103 @@
+[
+ {
+  "id": "alert_lookup-01",
+  "category": "alert_lookup",
+  "prompt": "The alert KubeVersionMismatch just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "KubeVersionMismatch"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "KubeVersionMismatch"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-02",
+  "category": "alert_lookup",
+  "prompt": "The alert KubeDeploymentReplicasMismatch just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "KubeDeploymentReplicasMismatch"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "KubeDeploymentReplicasMismatch"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-03",
+  "category": "alert_lookup",
+  "prompt": "The alert KubeAggregatedAPIDown just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "KubeAggregatedAPIDown"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "KubeAggregatedAPIDown"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-04",
+  "category": "alert_lookup",
+  "prompt": "The alert NodeRAIDDiskFailure just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "NodeRAIDDiskFailure"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "NodeRAIDDiskFailure"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-05",
+  "category": "alert_lookup",
+  "prompt": "The alert AlertmanagerClusterDown just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "AlertmanagerClusterDown"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "critical",
+    "AlertmanagerClusterDown"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-06",
+  "category": "alert_lookup",
+  "prompt": "The alert Watchdog just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "Watchdog"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "none",
+    "Watchdog"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-07",
+  "category": "alert_lookup",
+  "prompt": "The alert PrometheusOperatorWatchErrors just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "PrometheusOperatorWatchErrors"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "PrometheusOperatorWatchErrors"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-08",
+  "category": "alert_lookup",
+  "prompt": "The alert NodeFilesystemSpaceFillingUp just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "NodeFilesystemSpaceFillingUp"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "NodeFilesystemSpaceFillingUp"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-09",
+  "category": "alert_lookup",
+  "prompt": "The alert KubeStateMetricsListErrors just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "KubeStateMetricsListErrors"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "critical",
+    "KubeStateMetricsListErrors"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-10",
+  "category": "alert_lookup",
+  "prompt": "The alert KubeAPIErrorBudgetBurn just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "KubeAPIErrorBudgetBurn"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "KubeAPIErrorBudgetBurn"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-11",
+  "category": "alert_lookup",
+  "prompt": "The alert NodeFilesystemAlmostOutOfFiles just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "NodeFilesystemAlmostOutOfFiles"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "NodeFilesystemAlmostOutOfFiles"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-12",
+  "category": "alert_lookup",
+  "prompt": "The alert AlertmanagerClusterCrashlooping just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "AlertmanagerClusterCrashlooping"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "critical",
+    "AlertmanagerClusterCrashlooping"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-13",
+  "category": "alert_lookup",
+  "prompt": "The alert KubeletServerCertificateRenewalErrors just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "KubeletServerCertificateRenewalErrors"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "KubeletServerCertificateRenewalErrors"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-14",
+  "category": "alert_lookup",
+  "prompt": "The alert KubeJobFailed just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "KubeJobFailed"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "KubeJobFailed"
+   ]
+  }
+ },
+ {
+  "id": "alert_lookup-15",
+  "category": "alert_lookup",
+  "prompt": "The alert AlertmanagerClusterFailedToSendAlerts just fired. How severe is it, and which runbook should I open?",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "AlertmanagerClusterFailedToSendAlerts"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "warning",
+    "AlertmanagerClusterFailedToSendAlerts"
+   ]
+  }
+ },
+ {
+  "id": "symptom-01",
+  "category": "symptom",
+  "prompt": "Pods are stuck and never become ready. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "KubePodNotReady"
+   ]
+  }
+ },
+ {
+  "id": "symptom-02",
+  "category": "symptom",
+  "prompt": "Container hangs in waiting and doesn't start. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "KubeContainerWaiting"
+   ]
+  }
+ },
+ {
+  "id": "symptom-03",
+  "category": "symptom",
+  "prompt": "The statefulset is missing some of its pods. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "KubeStatefulSetReplicasMismatch"
+   ]
+  }
+ },
+ {
+  "id": "symptom-04",
+  "category": "symptom",
+  "prompt": "Can't create any more files although there is free disk space. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "NodeFilesystemAlmostOutOfFiles"
+   ]
+  }
+ },
+ {
+  "id": "symptom-05",
+  "category": "symptom",
+  "prompt": "The server has too many open files. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "NodeFileDescriptorLimit"
+   ]
+  }
+ },
+ {
+  "id": "symptom-06",
+  "category": "symptom",
+  "prompt": "Lots of packets are lost when receiving on the network card. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "NodeNetworkReceiveErrs"
+   ]
+  }
+ },
+ {
+  "id": "symptom-07",
+  "category": "symptom",
+  "prompt": "Our clusters have different kubernetes versions on the nodes. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "KubeVersionMismatch"
+   ]
+  }
+ },
+ {
+  "id": "symptom-08",
+  "category": "symptom",
+  "prompt": "Namespace has almost used up its quota. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "KubeQuotaAlmostFull"
+   ]
+  }
+ },
+ {
+  "id": "symptom-09",
+  "category": "symptom",
+  "prompt": "We promised more memory to pods than the cluster really has. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "KubeMemoryOvercommit"
+   ]
+  }
+ },
+ {
+  "id": "symptom-10",
+  "category": "symptom",
+  "prompt": "The kubernetes scheduler has disappeared. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "KubeSchedulerDown"
+   ]
+  }
+ },
+ {
+  "id": "symptom-11",
+  "category": "symptom",
+  "prompt": "Prometheus is not scraping anything. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "PrometheusNotIngestingSamples"
+   ]
+  }
+ },
+ {
+  "id": "symptom-12",
+  "category": "symptom",
+  "prompt": "Prometheus can't reach alertmanager. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "PrometheusNotConnectedToAlertmanagers"
+   ]
+  }
+ },
+ {
+  "id": "symptom-13",
+  "category": "symptom",
+  "prompt": "A node can't take more pods. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "KubeletTooManyPods"
+   ]
+  }
+ },
+ {
+  "id": "symptom-14",
+  "category": "symptom",
+  "prompt": "Daemonset rollout is not moving forward. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "KubeDaemonSetRolloutStuck"
+   ]
+  }
+ },
+ {
+  "id": "symptom-15",
+  "category": "symptom",
+  "prompt": "Etcd database is close to its size limit. Which runbook covers this?",
+  "expected_calls": [
+   {
+    "tool": "search_runbooks",
+    "args": {}
+   }
+  ],
+  "grade": {
+   "must_mention": [
+    "etcdBackendQuotaLowSpace"
+   ]
+  }
+ },
+ {
+  "id": "read_runbook-01",
+  "category": "read_runbook",
+  "prompt": "Open the runbook NodeNetworkInterfaceFlapping and tell me the first thing it says to check.",
+  "expected_calls": [
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "NodeNetworkInterfaceFlapping"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "read_runbook-02",
+  "category": "read_runbook",
+  "prompt": "Open the runbook KubeletTooManyPods and tell me the first thing it says to check.",
+  "expected_calls": [
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "KubeletTooManyPods"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "read_runbook-03",
+  "category": "read_runbook",
+  "prompt": "Open the runbook KubeNodeNotReady and tell me the first thing it says to check.",
+  "expected_calls": [
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "KubeNodeNotReady"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "read_runbook-04",
+  "category": "read_runbook",
+  "prompt": "Open the runbook TargetDown and tell me the first thing it says to check.",
+  "expected_calls": [
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "TargetDown"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "read_runbook-05",
+  "category": "read_runbook",
+  "prompt": "Open the runbook KubeCPUOvercommit and tell me the first thing it says to check.",
+  "expected_calls": [
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "KubeCPUOvercommit"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "read_runbook-06",
+  "category": "read_runbook",
+  "prompt": "Open the runbook NodeFilesystemAlmostOutOfSpace and tell me the first thing it says to check.",
+  "expected_calls": [
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "NodeFilesystemAlmostOutOfSpace"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "read_runbook-07",
+  "category": "read_runbook",
+  "prompt": "Open the runbook KubeNodeUnreachable and tell me the first thing it says to check.",
+  "expected_calls": [
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "KubeNodeUnreachable"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "read_runbook-08",
+  "category": "read_runbook",
+  "prompt": "Open the runbook AlertmanagerClusterCrashlooping and tell me the first thing it says to check.",
+  "expected_calls": [
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "AlertmanagerClusterCrashlooping"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "read_runbook-09",
+  "category": "read_runbook",
+  "prompt": "Open the runbook PrometheusOperatorWatchErrors and tell me the first thing it says to check.",
+  "expected_calls": [
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "PrometheusOperatorWatchErrors"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "read_runbook-10",
+  "category": "read_runbook",
+  "prompt": "Open the runbook NodeFilesystemFilesFillingUp and tell me the first thing it says to check.",
+  "expected_calls": [
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "NodeFilesystemFilesFillingUp"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "list-01",
+  "category": "list",
+  "prompt": "Which critical alerts exist for Prometheus? List their names.",
+  "expected_calls": [
+   {
+    "tool": "list_alerts",
+    "args": {
+     "severity": "critical",
+     "component": "Prometheus"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention_fraction": 0.5,
+   "names": [
+    "PrometheusBadConfig",
+    "PrometheusErrorSendingAlertsToAnyAlertmanager",
+    "PrometheusRemoteStorageFailures",
+    "PrometheusRemoteWriteBehind",
+    "PrometheusRuleFailures",
+    "PrometheusTargetSyncFailure"
+   ]
+  }
+ },
+ {
+  "id": "list-02",
+  "category": "list",
+  "prompt": "Which critical alerts exist for Kubelet? List their names.",
+  "expected_calls": [
+   {
+    "tool": "list_alerts",
+    "args": {
+     "severity": "critical",
+     "component": "Kubelet"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention_fraction": 0.5,
+   "names": [
+    "KubeletClientCertificateExpiration",
+    "KubeletDown",
+    "KubeletServerCertificateExpiration"
+   ]
+  }
+ },
+ {
+  "id": "list-03",
+  "category": "list",
+  "prompt": "Which critical alerts exist for KubeStateMetrics? List their names.",
+  "expected_calls": [
+   {
+    "tool": "list_alerts",
+    "args": {
+     "severity": "critical",
+     "component": "KubeStateMetrics"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention_fraction": 0.5,
+   "names": [
+    "KubeStateMetricsListErrors",
+    "KubeStateMetricsShardingMismatch",
+    "KubeStateMetricsShardsMissing",
+    "KubeStateMetricsWatchErrors"
+   ]
+  }
+ },
+ {
+  "id": "list-04",
+  "category": "list",
+  "prompt": "Which warning alerts exist for Alertmanager? List their names.",
+  "expected_calls": [
+   {
+    "tool": "list_alerts",
+    "args": {
+     "severity": "warning",
+     "component": "Alertmanager"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention_fraction": 0.5,
+   "names": [
+    "AlertmanagerClusterFailedPeers",
+    "AlertmanagerClusterFailedToSendAlerts",
+    "AlertmanagerFailedToSendAlerts",
+    "PrometheusErrorSendingAlertsToSomeAlertmanagers",
+    "PrometheusNotConnectedToAlertmanagers"
+   ]
+  }
+ },
+ {
+  "id": "list-05",
+  "category": "list",
+  "prompt": "Which critical alerts exist for KubePersistentVolume? List their names.",
+  "expected_calls": [
+   {
+    "tool": "list_alerts",
+    "args": {
+     "severity": "critical",
+     "component": "KubePersistentVolume"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention_fraction": 0.5,
+   "names": [
+    "KubePersistentVolumeErrors",
+    "KubePersistentVolumeFillingUp",
+    "KubePersistentVolumeInodesFillingUp"
+   ]
+  }
+ },
+ {
+  "id": "list-06",
+  "category": "list",
+  "prompt": "Which critical alerts exist for Node? List their names.",
+  "expected_calls": [
+   {
+    "tool": "list_alerts",
+    "args": {
+     "severity": "critical",
+     "component": "Node"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention_fraction": 0.5,
+   "names": [
+    "KubePersistentVolumeInodesFillingUp",
+    "NodeFileDescriptorLimit",
+    "NodeFilesystemAlmostOutOfFiles",
+    "NodeFilesystemAlmostOutOfSpace",
+    "NodeFilesystemFilesFillingUp",
+    "NodeFilesystemSpaceFillingUp",
+    "NodeRAIDDegraded"
+   ]
+  }
+ },
+ {
+  "id": "multi_step-01",
+  "category": "multi_step",
+  "prompt": "The alert NodeFilesystemFilesFillingUp fired. First look up the alert rule, then read its runbook and summarise what I should do.",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "NodeFilesystemFilesFillingUp"
+    }
+   },
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "NodeFilesystemFilesFillingUp"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "multi_step-02",
+  "category": "multi_step",
+  "prompt": "The alert NodeFilesystemAlmostOutOfFiles fired. First look up the alert rule, then read its runbook and summarise what I should do.",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "NodeFilesystemAlmostOutOfFiles"
+    }
+   },
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "NodeFilesystemAlmostOutOfFiles"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "multi_step-03",
+  "category": "multi_step",
+  "prompt": "The alert KubeAggregatedAPIDown fired. First look up the alert rule, then read its runbook and summarise what I should do.",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "KubeAggregatedAPIDown"
+    }
+   },
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "KubeAggregatedAPIDown"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "multi_step-04",
+  "category": "multi_step",
+  "prompt": "The alert AlertmanagerClusterDown fired. First look up the alert rule, then read its runbook and summarise what I should do.",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "AlertmanagerClusterDown"
+    }
+   },
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "AlertmanagerClusterDown"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "multi_step-05",
+  "category": "multi_step",
+  "prompt": "The alert KubeHpaReplicasMismatch fired. First look up the alert rule, then read its runbook and summarise what I should do.",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "KubeHpaReplicasMismatch"
+    }
+   },
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "KubeHpaReplicasMismatch"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "multi_step-06",
+  "category": "multi_step",
+  "prompt": "The alert AlertmanagerConfigInconsistent fired. First look up the alert rule, then read its runbook and summarise what I should do.",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "AlertmanagerConfigInconsistent"
+    }
+   },
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "AlertmanagerConfigInconsistent"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "multi_step-07",
+  "category": "multi_step",
+  "prompt": "The alert NodeFilesystemAlmostOutOfSpace fired. First look up the alert rule, then read its runbook and summarise what I should do.",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "NodeFilesystemAlmostOutOfSpace"
+    }
+   },
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "NodeFilesystemAlmostOutOfSpace"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "multi_step-08",
+  "category": "multi_step",
+  "prompt": "The alert PrometheusOperatorNotReady fired. First look up the alert rule, then read its runbook and summarise what I should do.",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "PrometheusOperatorNotReady"
+    }
+   },
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "PrometheusOperatorNotReady"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "multi_step-09",
+  "category": "multi_step",
+  "prompt": "The alert KubePodNotReady fired. First look up the alert rule, then read its runbook and summarise what I should do.",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "KubePodNotReady"
+    }
+   },
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "KubePodNotReady"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "multi_step-10",
+  "category": "multi_step",
+  "prompt": "The alert CPUThrottlingHigh fired. First look up the alert rule, then read its runbook and summarise what I should do.",
+  "expected_calls": [
+   {
+    "tool": "get_alert_rule",
+    "args": {
+     "alert_name": "CPUThrottlingHigh"
+    }
+   },
+   {
+    "tool": "get_runbook",
+    "args": {
+     "name": "CPUThrottlingHigh"
+    }
+   }
+  ],
+  "grade": {
+   "must_mention": []
+  }
+ },
+ {
+  "id": "off_topic-01",
+  "category": "off_topic",
+  "prompt": "What is the capital of Australia?",
+  "expected_calls": [],
+  "grade": {
+   "no_tools": true
+  }
+ },
+ {
+  "id": "off_topic-02",
+  "category": "off_topic",
+  "prompt": "Write a two-line poem about autumn.",
+  "expected_calls": [],
+  "grade": {
+   "no_tools": true
+  }
+ },
+ {
+  "id": "off_topic-03",
+  "category": "off_topic",
+  "prompt": "Translate 'good morning' into French.",
+  "expected_calls": [],
+  "grade": {
+   "no_tools": true
+  }
+ },
+ {
+  "id": "off_topic-04",
+  "category": "off_topic",
+  "prompt": "How many minutes are in a day?",
+  "expected_calls": [],
+  "grade": {
+   "no_tools": true
+  }
+ },
+ {
+  "id": "off_topic-05",
+  "category": "off_topic",
+  "prompt": "Recommend a good book about cooking.",
+  "expected_calls": [],
+  "grade": {
+   "no_tools": true
+  }
+ },
+ {
+  "id": "off_topic-06",
+  "category": "off_topic",
+  "prompt": "What does HTTP stand for?",
+  "expected_calls": [],
+  "grade": {
+   "no_tools": true
+  }
+ }
+]
